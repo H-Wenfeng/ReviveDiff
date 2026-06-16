@@ -62,14 +62,6 @@ Restored images are saved under `results/ReviveDiff/<test_name>/`.
 
 Evaluation is dataset-specific if you want numbers aligned with the paper.
 
-- Rain and generic paired restoration:
-```bash
-python eval.py --gt datasets/test/target --result results/ReviveDiff/ReviveDiff_test/Test_Dataset --y-channel
-```
-- LOL / low-light and other IR-SDE-style paired benchmarks:
-```bash
-python evaluation/eval_lowlight.py -dirA /path/to/gt -dirB /path/to/results
-```
 - GTA5 nighttime haze:
 ```bash
 python evaluation/calculate_psnr_ssim_GTA5.py --gt_path /path/to/gt --results_path /path/to/results --y_channel
