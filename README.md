@@ -85,7 +85,7 @@ For fair comparison, Smoke and Underwater use the same evaluation code as prior 
 
 ## Inference Results and Logs
 
-The inference results of ReviveDiff are available at the following link: [Google Drive](https://drive.google.com/file/d/1Yfct5D6vJeA7xmCCsKliE-rtCunIt2Ie/view?usp=drive_link). For datasets that were not evaluated with the original evaluation code of prior methods, we also provide the evaluation code used in this repository. The corresponding evaluation logs are included in the same package.
+The inference results of ReviveDiff are available at the following link: [Google Drive](https://drive.google.com/file/d/1Yfct5D6vJeA7xmCCsKliE-rtCunIt2Ie/view?usp=drive_link). For datasets that were not evaluated with the original evaluation code of IR-SDE, we also provide the evaluation code used in this repository(from previous studies, to be fair comparsion). The corresponding evaluation logs are included in the same package.
 
 ## Reported Results
 
