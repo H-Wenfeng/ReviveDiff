@@ -123,5 +123,4 @@ if __name__ == "__main__":
         measure_dirs(dirA, dirB, use_gpu=use_gpu, verbose=True)
 
 
-#增强前: PSNR 32.26, SSIM 0.921
-#增强后: PSNR 33.19, SSIM 0.935
+
